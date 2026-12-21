@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TraceGuard</string>
+    <string name="channel_critical_name">Critical Exposure Alerts</string>
+    <string name="channel_critical_desc">Instant alerts when monitored emails, SSNs, cards, or addresses appear in newly discovered breaches or compromised sites.</string>
+    <string name="channel_monitor_name">Monitoring &amp; Removal Updates</string>
+    <string name="channel_monitor_desc">Status updates for background privacy scans, opt-out queue progress, and statutory removal deadlines.</string>
+</resources>

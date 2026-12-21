@@ -1,0 +1,6 @@
+{
+  "name": "TraceGuard",
+  "description": "Privacy exposure monitor and data broker removal manager with real-time breach alerts, push notifications, and email alert dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
